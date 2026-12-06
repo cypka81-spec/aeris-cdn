@@ -1,0 +1,23 @@
+Aeris Proprietary Software License (v1.0)
+Copyright (c) 2026 Aeris (cypka81-spec). All Rights Reserved.
+
+This repository, all distributed scripts, loaders, VM bytecode payloads, kinematics
+and combat engines, protection modules, and associated assets are the exclusive
+proprietary intellectual property of the author ("Aeris" / cypka81-spec).
+
+STRICTLY PROHIBITED WITHOUT EXPLICIT WRITTEN AUTHORIZATION FROM THE AUTHOR:
+1. Reverse Engineering & Deobfuscation: You may not decompile, disassemble,
+   deobfuscate, unpack, trace, dump memory/constants/opcodes, or attempt to
+   recover source logic from any distributed artifact or loader payload.
+2. AI / Neural-Network / Automated Lifting Prohibition: You may not feed, prompt,
+   fine-tune, analyze, reconstruct, or deobfuscate any part of this software
+   using artificial intelligence, large language models (LLMs), neural networks,
+   deobfuscators, AST/IR lifters, or automated devirtualization tooling.
+3. No Redistribution or Derivative Works: Copying, mirroring, sharing, leaking,
+   rebranding, skidding, reselling, or creating derivative works based on any
+   component of this software is strictly forbidden.
+
+Permitted Use:
+End users are granted a limited, revocable, non-transferable right solely to
+execute official unmodified releases distributed by the author through official
+Aeris channels (https://discord.gg/t6rhaAZvhG).
